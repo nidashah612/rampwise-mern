@@ -1,0 +1,14 @@
+{
+  "name": "rampwise-assignment3",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Helper scripts for the report (screenshots + Word report). The app is in server/ and client/.",
+  "scripts": {
+    "screenshots": "node tools/screenshots.mjs",
+    "report": "node tools/build-report.js"
+  },
+  "devDependencies": {
+    "docx": "^9.0.0",
+    "playwright": "^1.49.0"
+  }
+}
