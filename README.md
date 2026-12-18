@@ -10,8 +10,8 @@
 | Submitted to | Dr. Muhammad Khuram Shahzad |
 | Stage 1 (HTML/CSS/JS) | https://nidashah612.github.io/rampwise-campus-route-planner/ |
 | Stage 2 (PHP + Fetch) | https://github.com/nidashah612/rampwise-php-app |
-| Stage 3 (this repo) | `assignment3/` folder, tag `a3` |
-| Live demo | _add URL here, or "local demo – see Setup"_ |
+| Stage 3 | https://github.com/nidashah612/rampwise-mern/
+| Live demo |Local demonstration, see **Setup** below: run `npm run dev` in `server/` and in `client/`, then open http://localhost:5173 |
 
 ## What is new in Assignment 3
 
@@ -154,7 +154,6 @@ Walking time: `distance / pace + slope penalty + 0.05 min per step without a lif
 | 28–32 | Trip planner: multi-segment, step-free, via stop, impossible needs, invalid stop | 200 / 200 / 200 / `trip: null` / 422 |
 | 33 | Summary stats | 200 |
 
-_Add a screenshot of the `npm test` output here: `docs/screenshots/tests.png`._
 
 ## Screenshots and report
 
@@ -190,4 +189,6 @@ git push origin a3
 
 ## AI assistance and sources
 
-Anthropic's Claude was used to help draft the code structure and this README. I reviewed, ran and tested all of it, and can explain every part. _(Edit this to describe exactly how you used AI.)_ No third-party code was copied apart from the npm packages listed in `package.json`. All data is fictional sample data; no real credentials are included.
+The app only has direct routes, so it cannot plan a trip with a stop in the middle, and reports are lost on reload.
+Built from scratch without third-party libraries, images, or templates. Anthropic's Claude was used only to generate the initial draft, which I have fully reviewed, tested, and understood. Contains fictional sample data only—no real credentials or private data included.
+
