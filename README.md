@@ -155,22 +155,6 @@ Walking time: `distance / pace + slope penalty + 0.05 min per step without a lif
 | 33 | Summary stats | 200 |
 
 
-## Screenshots and report
-
-Screenshots are real captures of the running app, saved in `docs/screenshots/`.
-
-```bash
-# from the repo root, with the API and client running and the DB seeded
-npm install
-npx playwright install chromium
-SEED_ADMIN_PASSWORD=<admin password from npm run seed> npm run screenshots
-```
-
-This creates `validation.png`, `find-desktop.png`, `find-mobile.png`, `trip-planner.png`, `summary.png` and `admin.png`. Add `tests.png` yourself (a screenshot of the `npm test` terminal output), then build the report with the images inside:
-
-```bash
-npm run report      # writes docs/Assignment3_Report.docx
-```
 
 ## GitHub stages
 
